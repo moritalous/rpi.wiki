@@ -13,3 +13,5 @@ Welcome to the rpi wiki!
 [6.chromiumのインストール](chromiumのインストール)
 
 [7.Webminをインストール](Webminをインストール)
+
+[8.Crontabで自動起動](Crontabで自動起動)
