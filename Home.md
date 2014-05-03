@@ -11,3 +11,5 @@ Welcome to the rpi wiki!
 [5.CUPSをインストール](CUPSをインストール)
 
 [6.chromiumのインストール](chromiumのインストール)
+
+[7.Webminをインストール](Webminをインストール)
