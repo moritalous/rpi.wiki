@@ -8,4 +8,4 @@ https://support.google.com/a/answer/2906017?hl=en
 
 `crontab -e`
 
-`@reboot start-stop-daemon -S -b -x /usr/bin/chromium -- --type=service --enable-cloud-print-proxy --no-service-autorun --noerrdialogs`
+`@reboot /usr/bin/chromium --type=service --enable-cloud-print-proxy --no-service-autorun --noerrdialogs`
