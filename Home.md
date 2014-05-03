@@ -5,3 +5,9 @@ Welcome to the rpi wiki!
 [2. Raspbianの初期設定](Raspbianの初期設定)
 
 [3.リモートデスクトップをインストール](リモートデスクトップをインストール)
+
+[4.Bonjourをインストール](Bonjourをインストール)
+
+[5.CUPSをインストール](CUPSをインストール)
+
+[6.chromiumのインストール](chromiumのインストール)
