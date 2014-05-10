@@ -15,3 +15,5 @@ Welcome to the rpi wiki!
 [7.Webminをインストール](Webminをインストール)
 
 [8.Crontabで自動起動](Crontabで自動起動)
+
+[9.wli-uc-gnを認識させる](wli-uc-gnを認識させる)
