@@ -17,3 +17,5 @@ Welcome to the rpi wiki!
 [8.Crontabで自動起動](Crontabで自動起動)
 
 [9.wli-uc-gnを認識させる](wli-uc-gnを認識させる)
+
+[10.USBメモリをマウント](USBメモリをマウント)
