@@ -21,3 +21,5 @@ Welcome to the rpi wiki!
 [10.USBメモリをマウント](USBメモリをマウント)
 
 [11.DLNAサーバにする](DLNAサーバにする)
+
+[12.SWAPをオフにする](SWAPをオフにする)
